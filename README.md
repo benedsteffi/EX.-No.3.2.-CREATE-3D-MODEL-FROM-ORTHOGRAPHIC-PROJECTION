@@ -29,11 +29,11 @@ To create a 3D model from given orthographic projection.
 * Create circular holes in both mounting plates using the Extrude 
   
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+## SKETCHES:
+<img width="815" height="472" alt="Screenshot 2026-11-29 170910" src="https://github.com/user-attachments/assets/815b8b10-f965-45dc-bc2f-6b9a02fd7931" />
 
 ## OUTPUT:
-<img width="815" height="472" alt="Screenshot 2026-11-29 170910" src="https://github.com/user-attachments/assets/815b8b10-f965-45dc-bc2f-6b9a02fd7931" />
+<img width="837" height="586" alt="Screenshot 2026-12-03 211101" src="https://github.com/user-attachments/assets/1197c93e-af49-442f-beb2-95b2c56e0d72" />
 
 
 ## RESULT:
